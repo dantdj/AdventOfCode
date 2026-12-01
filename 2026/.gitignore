@@ -1,0 +1,26 @@
+# .NET build and publish outputs
+[Bb]in/
+[Oo]bj/
+[Aa]rtifacts/
+
+# Test and benchmark results
+[Tt]est[Rr]esults/
+BenchmarkDotNet.Artifacts/
+*.coverage
+*.coveragexml
+
+# Visual Studio and Rider local settings
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# macOS metadata
+.DS_Store
+
+# Puzzle inputs
+sample.txt
+input.txt
