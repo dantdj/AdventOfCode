@@ -16,16 +16,15 @@ int PartOne(string input)
     {
         while (true)
         {
+            index = index == waypoints.Length - 1 ? 0 : index + 1;
+            distanceTravelled++;
+
             if (waypoints[index] == instruction)
             {
                 answer += distanceTravelled;
-                index = index == waypoints.Length - 1 ? 0 : index + 1;
-                distanceTravelled = 1;
+                distanceTravelled = 0;
                 break;
             }
-            
-            index = index == waypoints.Length - 1 ? 0 : index + 1;
-            distanceTravelled++;
         }
     }
 
